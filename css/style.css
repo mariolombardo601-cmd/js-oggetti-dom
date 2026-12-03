@@ -1,0 +1,88 @@
+/* Il CSS è già pronto: non serve toccarlo. Le classi in fondo le aggiungi e togli tu con JavaScript. */
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  background: #f4f6fb;
+  color: #1d2433;
+}
+
+main {
+  max-width: 640px;
+  margin: 24px auto;
+  padding: 24px;
+  background: #fff;
+  border: 2px solid #1d2433;
+  border-radius: 12px;
+}
+
+h1 { margin-top: 0; font-size: 1.6rem; }
+
+.consegna { color: #5a6478; font-size: .9rem; }
+
+.solo-console {
+  padding: 12px;
+  border: 2px dashed #1d2433;
+  border-radius: 8px;
+  background: #fff8d6;
+}
+
+button {
+  font: inherit;
+  padding: 8px 14px;
+  border: 2px solid #1d2433;
+  border-radius: 8px;
+  background: #ffd84d;
+  color: #1d2433;
+  cursor: pointer;
+}
+
+form { display: flex; flex-direction: column; gap: 6px; margin-top: 20px; }
+
+label { font-weight: bold; }
+
+input, select { font: inherit; padding: 8px; border: 2px solid #1d2433; border-radius: 6px; }
+
+.conteggio { font-weight: bold; }
+
+.messaggio { min-height: 1.5em; }
+
+/* ===== Le card della squadra ===== */
+.griglia-squadra {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 12px;
+}
+
+.card-giocatrice {
+  padding: 12px;
+  border: 2px solid #1d2433;
+  border-radius: 10px;
+  background: #eef3ff;
+  text-align: center;
+}
+
+.card-giocatrice h2 { margin: 6px 0 0; font-size: 1.05rem; }
+
+.card-giocatrice p { margin: 0; color: #5a6478; }
+
+.numero-maglia {
+  display: inline-block;
+  width: 48px;
+  height: 48px;
+  line-height: 44px;
+  border: 2px solid #1d2433;
+  border-radius: 50%;
+  background: #ffd84d;
+  font-size: 1.3rem;
+  font-weight: bold;
+}
+
+/* ===== Classi da usare con JavaScript ===== */
+.errore { color: #c0392b; font-weight: bold; }
+
+.tema-scuro { background: #10141f; color: #e8ecf6; }
+.tema-scuro main { background: #1d2433; border-color: #e8ecf6; }
+.tema-scuro .consegna { color: #b4bccc; }
