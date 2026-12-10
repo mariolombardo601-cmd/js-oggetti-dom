@@ -18,9 +18,18 @@ const prossimiFilm = [
 
 /*
   STEPS
-  1 - Preparazione: quali chiavi di filmDellaSera mi servono?
-  2 -
-  3 -
+  1 - Preparazione: quali chiavi di filmDellaSera mi servono? titolo, anno ,attori e durata minuti.
+  2 - mostraimo gli attori dall'array
+  3 - mostraimo i film in programmazione tramite la detrutturizzazione 
 */
 
 // # Il tuo codice
+console.log(
+  `${filmDellaSera.titolo} (${filmDellaSera.anno}) regista di ${filmDellaSera.attori[0]} ${filmDellaSera.durataMinuti} minuti`
+);
+console.log(
+  `Protagonisti: ${filmDellaSera.attori[0]} e ${filmDellaSera.attori[1]}`
+);
+prossimiFilm.forEach(({ titolo, anno }) => {
+  console.log(`In programma: ${titolo} (${anno})`);
+});

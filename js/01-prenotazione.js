@@ -1,6 +1,5 @@
 // Traccia 01 · La prenotazione
 // La consegna è nel README, alla voce "01 · La prenotazione".
-
 // # I dati: sono già pronti, non cambiarli.
 const nomeCliente = 'Elena';
 const numeroPersone = 4;
